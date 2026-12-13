@@ -50,5 +50,6 @@ rect = Rectangle() circ = Circle()
 print(rect.calculate_area()) print(circ.calculate_area())
 
 ## Output
+<img width="422" height="670" alt="26" src="https://github.com/user-attachments/assets/fa080bf5-a206-48b3-9964-aaa2877fc124" />
 
 ## Result
