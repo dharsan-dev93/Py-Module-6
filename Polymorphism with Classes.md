@@ -42,5 +42,6 @@ b = Beans() m = Mango()
 
 func(b) func(m)
 ## Output
+<img width="342" height="657" alt="30" src="https://github.com/user-attachments/assets/6232ff74-a4d8-4d57-a7b8-a8bda4517464" />
 
 ## Result
