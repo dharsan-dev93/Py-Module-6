@@ -22,5 +22,6 @@ obj_goldfish = Fish() obj_hammerhead = Shark()
 
 for obj in (obj_goldfish, obj_hammerhead): obj.type()
 ## OUTPUT
+<img width="432" height="432" alt="28" src="https://github.com/user-attachments/assets/eeb2efcf-466b-47f4-be54-f02517de11c0" />
 
 ## RESULT
