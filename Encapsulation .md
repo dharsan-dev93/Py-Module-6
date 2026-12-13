@@ -31,5 +31,6 @@ def display(self):
 ```
 rect = Rectangle()
 ## Output
+<img width="485" height="361" alt="27" src="https://github.com/user-attachments/assets/a7906cb6-5f2b-4139-84e3-8f8fa7cafd78" />
 
 ## Result
